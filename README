@@ -10,7 +10,7 @@ This BIDS dataset contains 24 recordings (24 EEGLAB) from 24 subject labels, 16.
 
 ## Citation and contact
 
-Rivera, Brian. "Shared Components Interfere With Fraction Magnitude Verification". https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/DPDVR9. This deposit is a signal-identical BIDS conversion of that release.
+Rivera, Brian. "Shared Components Interfere With Fraction Magnitude Verification". https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/DPDVR9. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
 
 ## Source
 Upstream record: Shared Components Interfere With Fraction Magnitude Verification, https://doi.org/10.7910/DVN/DPDVR9 (CC0-1.0), retrieved 2026-12-05.
@@ -26,7 +26,7 @@ Everything that is not a raw recording: stimulus files, analysis code, derived o
 
 ## Conversion
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 500.0 Hz.
 
 ## Licence and ethics status (2026-12-05)
 
@@ -35,4 +35,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 24 participant(s); 24 EEG recording(s); task(s): sharedcomponentsinterfere; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+- 24 participant(s); 24 EEG recording(s); task(s): sharedcomponentsinterfere; device (sidecar): Brain Products; sampling 500.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
