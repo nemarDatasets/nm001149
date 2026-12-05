@@ -1,9 +1,31 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Shared Components Interfere With Fraction Magnitude Verification",
+  "description": "EEG recordings from 24 participants performing a fraction magnitude verification task, examining how shared components between fractions interfere with magnitude judgments. The deposit is a BIDS conversion of a Harvard Dataverse release, with EEGLAB recordings rewritten as float32 BrainVision files and about 16 hours of data in total. Data were recorded at 500 Hz with a Brain Products system.",
+  "methods_description": "EEG was recorded at 500 Hz with a Brain Products device while participants performed a fraction magnitude verification task. Source EEGLAB .set files were converted to BrainVision format (float32) using MNE-Python and pybv, with event markers preserved.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Rivera, Brian": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fraction magnitude"
+    },
+    {
+      "term": "numerical cognition"
+    },
+    {
+      "term": "verification task"
+    },
+    {
+      "term": "interference"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/DPDVR9",
@@ -21,14 +43,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "3.32 GB (49 files)"
   ],
@@ -40,24 +59,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG recordings from 24 participants performing a fraction magnitude verification task, examining how shared components interfere with fraction magnitude processing. The dataset is a signal-identical BIDS conversion of a Harvard Dataverse release, comprising about 16 hours of data recorded at 500 Hz.",
-  "methods_description": "EEG was recorded at 500 Hz with a Brain Products system during a fraction magnitude verification task. Original EEGLAB .set files were converted to BrainVision format (float32) with MNE-Python and pybv, and the event markers were preserved.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "fraction magnitude"
-    },
-    {
-      "term": "numerical cognition"
-    },
-    {
-      "term": "magnitude verification"
-    },
-    {
-      "term": "mathematical cognition"
-    }
-  ],
-  "source_hash": "91b44f760b9e7d766c0b33a9eac4e75a2534794e2d1d036ec3e25e8e5fc0d645"
+  "source_hash": "cf19a64e6ebbaff0f951dda0a3348a00312e5e8aa5ac83e2489e10473687b9cb"
 }
