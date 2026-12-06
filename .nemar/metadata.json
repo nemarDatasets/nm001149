@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "description": "Continuous 31-channel scalp EEG recordings from 24 adults performing a sequential fraction magnitude equivalence verification task. Probe and target fractions elicited N270 and P300 event-related potentials, used to examine shared components that interfere with fraction magnitude verification. The data were converted from EEGLAB format to BrainVision for BIDS distribution.",
-  "methods_description": "EEG was recorded at 500 Hz with a Brain Products actiCHamp Ag/AgCl system, referenced online to Cz. Original EEGLAB .set recordings from Harvard Dataverse were converted to float32 BrainVision format using MNE-Python and pybv, preserving all event markers.",
+  "description": "Raw continuous 31-channel scalp EEG recordings from 24 right-handed adult undergraduates performing a fraction magnitude verification task, in which they judged whether a target fraction had the same numerical value as a preceding probe fraction. The data were recorded at 500 Hz at The University of Alabama and converted to BIDS-compliant BrainVision format from a Harvard Dataverse release. The dataset supports study of ERP effects such as N270 and P300 related to incongruity in fraction verification.",
+  "methods_description": "EEG was recorded with BrainVision Recorder at 500 Hz using a 32-electrode Brain Products actiCHamp cap referenced online to Cz, with a 0.5-70 Hz acquisition bandpass and electrode impedance below 20 kOhm. 31 active channels were stored. Original EEGLAB .set/.fdt files were converted to BrainVision format with pybv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,9 +18,6 @@
   "keywords": [
     {
       "term": "EEG"
-    },
-    {
-      "term": "fraction magnitude"
     },
     {
       "term": "fraction verification"
@@ -38,7 +35,22 @@
       "term": "event-related potentials"
     },
     {
-      "term": "sequential verification task"
+      "term": "fractions"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+    },
+    {
+      "term": "Mathematics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008433"
     }
   ],
   "related_identifiers": [
@@ -69,7 +81,7 @@
     "eeg"
   ],
   "sizes": [
-    "3.32 GB (50 files)"
+    "3.32 GB (75 files)"
   ],
   "formats": [
     ".eeg",
@@ -81,5 +93,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6424c103982dca462939eae4af4c287996520222e069f783999357c55e2ef152"
+  "source_hash": "043e7330231f7ea4a649c35e8914c7dc2b5873fd0bd4f4efdbf43d4cd4b7b36e"
 }
