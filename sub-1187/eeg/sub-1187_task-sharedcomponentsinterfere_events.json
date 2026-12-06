@@ -1,19 +1,102 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0.",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event.",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "Comment/Active Shielding: On",
+      "2": "Comment/S  1",
+      "3": "Comment/S  2",
+      "4": "Comment/S  3",
+      "5": "Comment/S  4",
+      "6": "Comment/S  5",
+      "7": "Comment/S  6",
+      "8": "Comment/S  7",
+      "9": "Comment/S  8",
+      "10": "Comment/S  9",
+      "11": "Comment/S 10",
+      "12": "Comment/S 11",
+      "13": "Comment/S 12",
+      "14": "Comment/S 13",
+      "15": "Comment/S 14",
+      "16": "Comment/S 15",
+      "17": "Comment/S 20",
+      "18": "Comment/S 21",
+      "19": "Comment/S 22",
+      "20": "Comment/S 23",
+      "21": "Comment/S 24",
+      "22": "Comment/S 30",
+      "23": "Comment/S 32",
+      "24": "Comment/S 33",
+      "25": "Comment/S 34",
+      "26": "Comment/S 40",
+      "27": "Comment/S 41",
+      "28": "Comment/S 42",
+      "29": "Comment/S 43",
+      "30": "Comment/S 44",
+      "31": "Comment/S 50",
+      "32": "Comment/S100",
+      "33": "Comment/S101",
+      "34": "Comment/S102",
+      "35": "Comment/S103",
+      "36": "Comment/S104",
+      "37": "Comment/S105",
+      "38": "Comment/S106",
+      "39": "Comment/S107",
+      "40": "Comment/S108",
+      "41": "Comment/S109",
+      "42": "Comment/S120",
+      "43": "Comment/S121",
+      "44": "Comment/S122",
+      "45": "Comment/S123",
+      "46": "Comment/S124",
+      "47": "Comment/S130",
+      "48": "Comment/S131",
+      "49": "Comment/S132",
+      "50": "Comment/S133",
+      "51": "Comment/S134",
+      "52": "Comment/S140",
+      "53": "Comment/S141",
+      "54": "Comment/S142",
+      "55": "Comment/S143",
+      "56": "Comment/S144",
+      "57": "Comment/S200",
+      "58": "Comment/S201",
+      "59": "Comment/S220",
+      "60": "Comment/S221",
+      "61": "Comment/S222",
+      "62": "Comment/S223",
+      "63": "Comment/S224",
+      "64": "Comment/S230",
+      "65": "Comment/S231",
+      "66": "Comment/S232",
+      "67": "Comment/S233",
+      "68": "Comment/S234",
+      "69": "Comment/S240",
+      "70": "Comment/S241",
+      "71": "Comment/S242",
+      "72": "Comment/S243",
+      "73": "Comment/S244",
+      "74": "Comment/S254",
+      "75": "Comment/S255",
+      "76": "Comment/boundary"
     }
+  },
+  "trial_type": {
+    "Description": "The type, category, or name of the event.",
+    "LongName": "Event category"
+  }
 }
