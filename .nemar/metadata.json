@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "description": "EEG recordings from 24 participants performing a fraction magnitude verification task, examining how shared components between fractions interfere with magnitude judgments. The deposit is a BIDS conversion of a Harvard Dataverse release, with EEGLAB recordings rewritten as float32 BrainVision files and about 16 hours of data in total. Data were recorded at 500 Hz with a Brain Products system.",
-  "methods_description": "EEG was recorded at 500 Hz with a Brain Products device while participants performed a fraction magnitude verification task. Source EEGLAB .set files were converted to BrainVision format (float32) using MNE-Python and pybv, with event markers preserved.",
+  "description": "EEG recordings from 24 participants performing a fraction magnitude verification task, examining how shared components interfere with fraction magnitude processing. This BIDS conversion contains 24 EEG recordings (about 16 hours in total) sampled at 500 Hz with a Brain Products system. The data are converted from the original EEGLAB files into BrainVision format.",
+  "methods_description": "EEG was recorded at 500 Hz with a Brain Products system while participants performed a fraction magnitude verification task. The original EEGLAB .set files were rewritten as float32 BrainVision files using MNE-Python and pybv, and the event markers were preserved.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,13 +14,13 @@
       "term": "EEG"
     },
     {
-      "term": "fraction magnitude"
+      "term": "fraction magnitude verification"
     },
     {
       "term": "numerical cognition"
     },
     {
-      "term": "verification task"
+      "term": "mathematical cognition"
     },
     {
       "term": "interference"
@@ -49,15 +49,17 @@
     "eeg"
   ],
   "sizes": [
-    "3.32 GB (49 files)"
+    "3.32 GB (50 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cf19a64e6ebbaff0f951dda0a3348a00312e5e8aa5ac83e2489e10473687b9cb"
+  "source_hash": "30bb4be10db3369377cd539b4b25b92eef51ccb34d91e46b7fcb4e285550c765"
 }
