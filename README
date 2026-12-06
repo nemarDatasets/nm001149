@@ -1,38 +1,29 @@
 # Shared Components Interfere With Fraction Magnitude Verification
 
-## What this dataset is
+## Dataset overview
 
-BIDS (raw) EEG dataset: Shared Components Interfere With Fraction Magnitude Verification. This deposit contains 24 participant(s); 24 EEG recording(s); task(s): sharedcomponentsinterfere. Source record: https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/DPDVR9.
-EEG data from 24 participants doing a fraction magnitude verification task.
+Continuous 31-channel scalp EEG recordings (`DatasetType: raw`, `500.0 Hz`) from 24 adults performing a sequential fraction magnitude equivalence verification task (`probe` vs `target` fractions eliciting N270 and P300 ERPs) at The University of Alabama:
 
-This BIDS dataset contains 24 recordings (24 EEGLAB) from 24 subject labels, 16.0 h of data in total (measured from the file headers).
+- Upstream Harvard Dataverse release: Brian Rivera, https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/DPDVR9 (`10.7910/DVN/DPDVR9`, CC0-1.0)
+- Companion article: Rivera & Soylu (2021), *Neuropsychologia* 161:108015, https://doi.org/10.1016/j.neuropsychologia.2021.108015
 
+## Acquisition and BIDS conversion
 
-## Citation and contact
+EEG was acquired at `500.0 Hz` (`60 Hz` mains) with a `Brain Products actiCHamp` Ag/AgCl system referenced online to `Cz`. Because NEMAR does not distribute MATLAB `.set` containers, the 24 continuous `500 Hz` EEGLAB `.set` recordings from Harvard Dataverse were converted via MNE-Python and `pybv` into IEEE float32 BrainVision (`.vhdr/.vmrk/.eeg`, max relative difference `5.9e-08`), preserving all `59,397` in-bounds event markers (`task-sharedcomponentsinterfere`). Non-recording scripts and spreadsheets remain at `10.7910/DVN/DPDVR9`.
 
-Rivera, Brian. "Shared Components Interfere With Fraction Magnitude Verification". https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/DPDVR9. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
+Because neither the Harvard Dataverse `DPDVR9` deposit nor the companion paper provides a numeric lookup table for the `Comment/S*` stimulus trigger codes stored in the `.set` files, those levels are marked `'not documented upstream'` in root `events.json` (`value` holds the sequential MNE event ID).
 
-## Source
-Upstream record: Shared Components Interfere With Fraction Magnitude Verification, https://doi.org/10.7910/DVN/DPDVR9 (CC0-1.0), retrieved 2026-12-05.
+Total measured duration across all recordings is `15.96 hours`.
 
-## What was converted
-- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- The file names carry no task name; the task label `sharedcomponentsinterfere` was taken from the upstream record text (the upstream record title in condensed form; no file or folder name carries a task name).
+## Participant count
 
-- The source recordings were EEGLAB `.set` files (24 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 5.9e-08) and the 59397 event markers inside the recorded samples were preserved.
+All `24` participants described in the upstream release and companion article are present one-to-one in `participants.tsv`.
 
-## What was left out
-Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+## Quality-control derivatives
 
-## Conversion
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 500.0 Hz.
+## Licence and ethics approvals
 
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
-
-## At a glance
-
-- 24 participant(s); 24 EEG recording(s); task(s): sharedcomponentsinterfere; device (sidecar): Brain Products; sampling 500.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
+- Licence: `CC0-1.0` (matching the upstream release).
+- Ethics approval (from https://doi.org/10.1016/j.neuropsychologia.2021.108015, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "The research was approved by the Institutional Review Board of The University of Alabama (IRB # 15-OR-314-R2)."

@@ -4,7 +4,8 @@
   "DatasetType": "raw",
   "License": "CC0-1.0",
   "Authors": [
-    "Rivera, Brian"
+    "Brian Rivera",
+    "Firat Soylu"
   ],
   "SourceDatasets": [
     {
@@ -13,8 +14,12 @@
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuropsychologia.2021.108015",
     "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/DPDVR9"
   ],
-  "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.4",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The research was approved by the Institutional Review Board of The University of Alabama (IRB # 15-OR-314-R2)."
+  ]
 }
