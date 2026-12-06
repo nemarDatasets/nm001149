@@ -1,29 +1,44 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "description": "EEG recordings from 24 participants performing a fraction magnitude verification task, examining how shared components interfere with fraction magnitude processing. This BIDS conversion contains 24 EEG recordings (about 16 hours in total) sampled at 500 Hz with a Brain Products system. The data are converted from the original EEGLAB files into BrainVision format.",
-  "methods_description": "EEG was recorded at 500 Hz with a Brain Products system while participants performed a fraction magnitude verification task. The original EEGLAB .set files were rewritten as float32 BrainVision files using MNE-Python and pybv, and the event markers were preserved.",
+  "description": "Continuous 31-channel scalp EEG recordings from 24 adults performing a sequential fraction magnitude equivalence verification task. Probe and target fractions elicited N270 and P300 event-related potentials, used to examine shared components that interfere with fraction magnitude verification. The data were converted from EEGLAB format to BrainVision for BIDS distribution.",
+  "methods_description": "EEG was recorded at 500 Hz with a Brain Products actiCHamp Ag/AgCl system, referenced online to Cz. Original EEGLAB .set recordings from Harvard Dataverse were converted to float32 BrainVision format using MNE-Python and pybv, preserving all event markers.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
-    "Rivera, Brian": {}
+    "Rivera, Brian": {},
+    "Brian Rivera": {
+      "orcid": "0000-0002-5189-8717"
+    },
+    "Firat Soylu": {
+      "orcid": "0000-0003-0743-818X"
+    }
   },
   "keywords": [
     {
       "term": "EEG"
     },
     {
-      "term": "fraction magnitude verification"
+      "term": "fraction magnitude"
+    },
+    {
+      "term": "fraction verification"
     },
     {
       "term": "numerical cognition"
     },
     {
-      "term": "mathematical cognition"
+      "term": "N270"
     },
     {
-      "term": "interference"
+      "term": "P300"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "sequential verification task"
     }
   ],
   "related_identifiers": [
@@ -41,6 +56,11 @@
       "identifier": "https://nemar.org/dataset/nm001149",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.neuropsychologia.2021.108015",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -61,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "30bb4be10db3369377cd539b4b25b92eef51ccb34d91e46b7fcb4e285550c765"
+  "source_hash": "6424c103982dca462939eae4af4c287996520222e069f783999357c55e2ef152"
 }
