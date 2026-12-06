@@ -2,22 +2,25 @@
 
 ## Dataset overview
 
-Continuous 31-channel scalp EEG recordings (`DatasetType: raw`, `500.0 Hz`) from 24 adults performing a sequential fraction magnitude equivalence verification task (`probe` vs `target` fractions eliciting N270 and P300 ERPs) at The University of Alabama:
+Raw continuous 31-channel scalp EEG recordings (`DatasetType: "raw"`, `500.0 Hz`, converted from EEGLAB `.set/.fdt` to IEEE float32 BrainVision `.vhdr/.vmrk/.eeg`) from 24 right-handed adult participants (`sub-1102`..`sub-1216`, `task-fractionverification`) judging numerical magnitude equivalence of fraction pairs at The University of Alabama:
 
-- Upstream Harvard Dataverse release: Brian Rivera, https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/DPDVR9 (`10.7910/DVN/DPDVR9`, CC0-1.0)
-- Companion article: Rivera & Soylu (2021), *Neuropsychologia* 161:108015, https://doi.org/10.1016/j.neuropsychologia.2021.108015
+- Converted Harvard Dataverse release: Brian Rivera, v1.0, https://doi.org/10.7910/DVN/DPDVR9 (`10.7910/DVN/DPDVR9`, `CC0-1.0`)
+- Companion article: Brian Rivera and Firat Soylu (2021), "Incongruity in fraction verification elicits N270 and P300 ERP effects", *Neuropsychologia* 161:108015, https://doi.org/10.1016/j.neuropsychologia.2021.108015
 
-## Acquisition and BIDS conversion
+Total duration across all 24 recordings is `15.96 hours` (`15.963828 h`) measured directly from the recording headers.
 
-EEG was acquired at `500.0 Hz` (`60 Hz` mains) with a `Brain Products actiCHamp` Ag/AgCl system referenced online to `Cz`. Because NEMAR does not distribute MATLAB `.set` containers, the 24 continuous `500 Hz` EEGLAB `.set` recordings from Harvard Dataverse were converted via MNE-Python and `pybv` into IEEE float32 BrainVision (`.vhdr/.vmrk/.eeg`, max relative difference `5.9e-08`), preserving all `59,397` in-bounds event markers (`task-sharedcomponentsinterfere`). Non-recording scripts and spreadsheets remain at `10.7910/DVN/DPDVR9`.
+## Task label key and event markers
 
-Because neither the Harvard Dataverse `DPDVR9` deposit nor the companion paper provides a numeric lookup table for the `Comment/S*` stimulus trigger codes stored in the `.set` files, those levels are marked `'not documented upstream'` in root `events.json` (`value` holds the sequential MNE event ID).
+- `task-fractionverification`: Fraction magnitude verification paradigm (Rivera & Soylu, 2021) in which participants judged whether a target fraction had the same numerical value as a preceding probe fraction (each participant has one continuous recording `sub-<ID>_task-fractionverification_eeg.*` converted from `<ID>.set/.fdt`).
+- During `pybv` conversion from EEGLAB `.set` to BrainVision `.vmrk`, markers were exported as BrainVision `Comment` markers, producing the `'Comment/'` prefix in `*_events.tsv` `trial_type` (`59,397` total markers across the 24 recordings). Because neither `HD_FMV_AnalysisScript.m` nor the paper provides the external ERPLAB binlister text file mapping individual `S*` trigger numbers to stimulus conditions, `Comment/S*` levels are marked `'not documented upstream'` in root `events.json` (`value` holds the sequential MNE event ID).
 
-Total measured duration across all recordings is `15.96 hours`.
+## Participant count and omitted files (`sourcedata/README`)
 
-## Participant count
+Participant count: Rivera and Soylu (2021, Sec. 2.1) recruited 25 right-handed undergraduate students and excluded 1 participant due to an EEG equipment problem, leaving the 24 participants (sub-1102..sub-1216) deposited in Harvard Dataverse DPDVR9 v1.0. Companion MATLAB script `HD_FMV_AnalysisScript.m` (`14.3 KB`) and `.DS_Store` are omitted here and remain at https://doi.org/10.7910/DVN/DPDVR9.
 
-All `24` participants described in the upstream release and companion article are present one-to-one in `participants.tsv`.
+## Acquisition, recording passband, and BIDS conversion
+
+EEG was recorded with `BrainVision Recorder` at `500.0 Hz` (`60 Hz` US mains, `0.5–70.0 Hz` acquisition bandpass filter, electrode impedance `<20 kΩ`) using a 32-electrode `Brain Products actiCHamp` cap referenced online to `Cz` (`31` active channels stored; offline `256 Hz` resampling and `0.1–30 Hz` filtering in Rivera & Soylu 2021 were analysis-time steps not applied to these raw recordings). `low_cutoff = 0.5` and `high_cutoff = 70.0` in `*_channels.tsv` and `HardwareFilters` in `*_eeg.json` record the `0.5–70 Hz` acquisition passband. All 24 `.set/.fdt` files were rewritten into IEEE float32 BrainVision format preserving sample values to float32 precision.
 
 ## Quality-control derivatives
 
@@ -25,5 +28,5 @@ All `24` participants described in the upstream release and companion article ar
 
 ## Licence and ethics approvals
 
-- Licence: `CC0-1.0` (matching the upstream release).
-- Ethics approval (from https://doi.org/10.1016/j.neuropsychologia.2021.108015, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "The research was approved by the Institutional Review Board of The University of Alabama (IRB # 15-OR-314-R2)."
+- Licence: `CC0-1.0` (matching Harvard Dataverse `10.7910/DVN/DPDVR9` v1.0).
+- Ethics approval (from Rivera & Soylu, 2021, https://doi.org/10.1016/j.neuropsychologia.2021.108015, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "The research was approved by the Institutional Review Board of The University of Alabama (IRB # 15-OR-314-R2)."

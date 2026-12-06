@@ -1,0 +1,6 @@
+# Upstream source manifest (`10.7910/DVN/DPDVR9` v1.0)
+
+Source deposit: Brian Rivera, "Shared Components Interfere With Fraction Magnitude Verification", Harvard Dataverse v1.0, https://doi.org/10.7910/DVN/DPDVR9 (`CC0-1.0`).
+
+- Converted: all 24 raw EEGLAB `.set/.fdt` participant recordings (`1102`..`1216`, 48 files) into IEEE float32 BrainVision (`.vhdr/.vmrk/.eeg`) under `sub-1102`..`sub-1216` and task label `task-fractionverification`.
+- Omitted: MATLAB analysis script `HD_FMV_AnalysisScript.m` (`14,284 B`) and `.DS_Store` (`6,148 B`).

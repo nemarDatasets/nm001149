@@ -8,7 +8,7 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Marker string from upstream EEGLAB .set event structure",
+    "Description": "Marker string from upstream EEGLAB .set event structure, prefixed with 'Comment/' by pybv when exporting non-integer/mixed markers to BrainVision .vmrk format",
     "Levels": {
       "Comment/Active Shielding: On": "Brain Products actiCHamp active shielding status comment",
       "Comment/S  1": "not documented upstream",

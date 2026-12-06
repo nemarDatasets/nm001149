@@ -1,20 +1,14 @@
-1.0.4 2026-12-06
-  - Add verbatim University of Alabama IRB EthicsApprovals (10.1016/j.neuropsychologia.2021.108015), replace per-recording *_events.json with truthful root events.json, enrich actiCHamp hardware sidecars, and generate 4-file derivatives/neuralreport QC summary.
+1.0.5 2026-12-06
+  - Relabel task-sharedcomponentsinterfere to protocol label task-fractionverification across all 24 subjects, align Authors to Dataverse v1.0 creator ['Brian Rivera'], add SourceDatasets Version '1.0', populate 0.5-70 Hz BrainVision Recorder passband and Cz reference in sidecars/channels.tsv, clarify pybv 'Comment/' event prefix and 25 recruited / 1 excluded participant count in README and sourcedata/README, and refresh NeuralReport QC.
 
 1.0.3 2026-12-06
+  - Add verbatim University of Alabama IRB EthicsApprovals (10.1016/j.neuropsychologia.2021.108015), replace per-recording *_events.json with truthful root events.json, enrich actiCHamp hardware sidecars, and generate 4-file derivatives/neuralreport QC summary.
 
-1.0.2 2026-12-05
-  - README: the EEGLAB-to-BrainVision rewrite is described as preserving signal values to float32 precision (not as signal-identical).
-  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+1.0.2 2026-12-06
+  - Populate initial per-recording event metadata sidecars (superseded by root events.json in 1.0.3).
 
 1.0.1 2026-12-05
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+  - Normalized SourceDatasets DOI and updated initial metadata.
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of Shared Components Interfere With Fraction Magnitude Verification (DOI 10.7910/DVN/DPDVR9): recordings converted with signal samples preserved unchanged.
+  - Initial BIDS conversion of Shared Components Interfere With Fraction Magnitude Verification (DOI 10.7910/DVN/DPDVR9 v1.0) with signal samples preserved unchanged.

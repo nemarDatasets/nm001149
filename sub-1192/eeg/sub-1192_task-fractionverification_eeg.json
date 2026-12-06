@@ -1,0 +1,26 @@
+{
+  "TaskName": "fractionverification",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2139.098,
+  "RecordingType": "continuous",
+  "EEGReference": "Cz",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 31,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "actiCHamp",
+  "TaskDescription": "Delayed fraction magnitude verification ERP paradigm (Rivera & Soylu 2021): participants judged whether a target fraction matched the numerical magnitude of an initial probe fraction across congruent and shared-component incongruent conditions.",
+  "HardwareFilters": {
+    "BrainVision Recorder acquisition bandpass (Rivera & Soylu 2021 Sec. 2.3)": {
+      "HighPassCutoffHz": 0.5,
+      "LowPassCutoffHz": 70.0
+    }
+  }
+}
