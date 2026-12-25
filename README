@@ -1,5 +1,7 @@
 # Shared Components Interfere With Fraction Magnitude Verification
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Dataset overview
 
 Raw continuous 31-channel scalp EEG recordings (`DatasetType: "raw"`, `500.0 Hz`, converted from EEGLAB `.set/.fdt` to IEEE float32 BrainVision `.vhdr/.vmrk/.eeg`) from 24 right-handed adult participants (`sub-1102`..`sub-1216`, `task-fractionverification`) judging numerical magnitude equivalence of fraction pairs at The University of Alabama:

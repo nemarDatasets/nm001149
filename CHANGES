@@ -1,4 +1,5 @@
 1.0.5 2026-12-06
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Relabel task-sharedcomponentsinterfere to protocol label task-fractionverification across all 24 subjects, align Authors to Dataverse v1.0 creator ['Brian Rivera'], add SourceDatasets Version '1.0', populate 0.5-70 Hz BrainVision Recorder passband and Cz reference in sidecars/channels.tsv, clarify pybv 'Comment/' event prefix and 25 recruited / 1 excluded participant count in README and sourcedata/README, and refresh NeuralReport QC.
 
 1.0.3 2026-12-06
