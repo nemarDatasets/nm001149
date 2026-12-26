@@ -1,3 +1,7 @@
+1.0.7	2026-12-26
+  - Identify the current BrainVision headers through the scan tables and distinguish earlier annex versions from the single Git-tracked quality report.
+  - Document the 75 trigger codes and two non-trigger labels in events.json.
+
 1.0.6	2026-12-26
   - Document the Harvard Dataverse source, conversion scope and consent. Add the official CC0-1.0 text and restore the release history.
   - Replace recording-specific event indices with the original numeric triggers across all recordings. Preserve marker descriptions and timing.

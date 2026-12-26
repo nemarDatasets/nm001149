@@ -22,7 +22,11 @@ The 24 marker files contain 59,397 entries, including recording boundaries and e
 
 The researchers used a Brain Products actiCHamp system with 32 electrodes in the 10–20 layout. Cz served as the online reference, leaving 31 recorded EEG channels. BrainVision Recorder sampled at 500 Hz with a 0.5–70 Hz acquisition passband. The 256 Hz resampling and 0.1–30 Hz filtering described in the paper were analysis steps. These files retain the acquisition sampling rate. Each recording has a header (`.vhdr`), marker file (`.vmrk`) and sample file (`.eeg`).
 
-The curation team generated the quality report in `derivatives/neuralreport/report.html`. Its summary and supporting metadata accompany it in the same directory.
+## Recording files and quality report
+
+Each participant’s `_scans.tsv` points to one de-identified `.vhdr` header. Open that header to load the matching `.eeg` samples and `.vmrk` markers. The 24 headers and 24 sample files use Git annex. The 24 marker files and the single [NeuralReport](derivatives/neuralreport/report.html) are stored directly in Git.
+
+Earlier revisions reference 24 superseded headers and two older copies of the report in annex storage. These are previous versions of files for the same 24 recordings. Use the headers listed in the current scan tables and the linked report together.
 
 ## Ethics and consent
 
