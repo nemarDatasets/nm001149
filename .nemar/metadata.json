@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "description": "Raw continuous 31-channel scalp EEG recordings from 24 right-handed adult participants performing a fraction magnitude verification task, in which they judged whether a target fraction had the same numerical value as a preceding probe fraction. Data were recorded at 500 Hz at The University of Alabama and converted to BIDS-compliant BrainVision format. The dataset supports investigation of ERP effects such as the N270 and P300 in fraction verification.",
-  "methods_description": "EEG was recorded with BrainVision Recorder at 500 Hz using a 32-electrode Brain Products actiCHamp cap referenced online to Cz, with a 0.5-70 Hz acquisition bandpass and impedances below 20 kOhm. Original EEGLAB .set/.fdt files were converted to BrainVision float32 format using pybv.",
+  "description": "Raw continuous 31-channel scalp EEG recordings from 24 right-handed undergraduate adults performing a fraction magnitude verification task, in which they judged whether a target fraction had the same numerical value as a preceding probe fraction. The data were recorded at The University of Alabama and converted from EEGLAB format to BrainVision format for BIDS. The dataset supports investigation of ERP effects, such as N270 and P300, associated with incongruity in fraction verification.",
+  "methods_description": "EEG was recorded with BrainVision Recorder at 500 Hz using a 32-electrode Brain Products actiCHamp cap referenced online to Cz (31 active channels stored in the raw recordings), with a 0.5-70 Hz acquisition bandpass and electrode impedance below 20 kOhm. Participants judged whether pairs of fractions were numerically equivalent. Recordings were converted from EEGLAB .set/.fdt to BrainVision .vhdr/.vmrk/.eeg using pybv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,6 @@
       "term": "numerical cognition"
     },
     {
-      "term": "mathematical cognition"
-    },
-    {
       "term": "event-related potentials"
     },
     {
@@ -36,6 +33,27 @@
     },
     {
       "term": "P300"
+    },
+    {
+      "term": "fractions"
+    },
+    {
+      "term": "mathematical cognition"
+    },
+    {
+      "term": "Mathematics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008433"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
     }
   ],
   "related_identifiers": [
@@ -57,7 +75,7 @@
     {
       "identifier": "10.1016/j.neuropsychologia.2021.108015",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -78,5 +96,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7449204347fd5d779256cb5f5c7004091bb5af3774194529e85a1970faaeda70"
+  "source_hash": "8e746933a69b485b3b3f23ec30e02176b1123298c9ffb6b9960c47fc8e13d619"
 }
