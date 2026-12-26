@@ -35,3 +35,7 @@ Rivera and Soylu (2021, section 2.1) report the following.
 > The research was approved by the Institutional Review Board of The University of Alabama (IRB # 15-OR-314-R2).
 
 > Written informed consent was obtained from the participants of the study.
+
+## Authorship
+
+`dataset_description.json` lists Brian Rivera and Firat Soylu (matching `.nemar/metadata.json`). The upstream Harvard Dataverse deposit lists Brian Rivera as the sole creator.
