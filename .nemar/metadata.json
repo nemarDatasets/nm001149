@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "description": "Raw EEG dataset from 24 undergraduate participants performing a fraction magnitude verification task, in which they judged whether a probe fraction and a target fraction had the same numerical value. Continuous 31-channel recordings were acquired at 500 Hz and total about 16 hours. The data were converted to BrainVision format and support study of ERP effects such as N270 and P300 during fraction verification.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp system using 32 electrodes in the 10-20 layout, with Cz as the online reference (31 EEG channels). BrainVision Recorder sampled at 500 Hz with a 0.5-70 Hz passband. Participants viewed a probe fraction followed by a target and pressed a button to indicate a match or mismatch in value.",
+  "description": "Raw EEG recordings from 24 undergraduate participants performing a fraction magnitude verification task, judging whether two fractions had the same numerical value. The dataset contains continuous BrainVision recordings (31 EEG channels, 500 Hz) totaling about 16 hours, with event markers for stimulus presentation. It supports research on the neural correlates of incongruity in fraction processing.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp system with 32 electrodes in the 10-20 layout, Cz as online reference, at 500 Hz with a 0.5-70 Hz acquisition passband. Participants saw a probe fraction followed by a target and pressed a button to indicate a match or mismatch in value. Original EEGLAB files were converted to BrainVision format with float32 samples.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,22 +23,25 @@
       "term": "fraction magnitude verification"
     },
     {
-      "term": "fractions"
-    },
-    {
       "term": "numerical cognition"
     },
     {
-      "term": "mathematical cognition"
+      "term": "event-related potentials"
     },
     {
-      "term": "event-related potentials"
+      "term": "mathematics"
     },
     {
       "term": "N270"
     },
     {
       "term": "P300"
+    },
+    {
+      "term": "fractions"
+    },
+    {
+      "term": "incongruity"
     }
   ],
   "related_identifiers": [
@@ -60,7 +63,7 @@
     {
       "identifier": "10.1016/j.neuropsychologia.2021.108015",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -81,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b2e534766307dd8b21bc4e8bba324c21f0cb558e724b2740260b790e0a31b34b"
+  "source_hash": "de72c159404334584acf31ac4a5f054b9fbf08f7bf1f718615d9890232a5a9f1"
 }
