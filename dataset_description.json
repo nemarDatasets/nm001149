@@ -4,7 +4,8 @@
   "DatasetType": "raw",
   "License": "CC0-1.0",
   "Authors": [
-    "Brian Rivera"
+    "Brian Rivera",
+    "Firat Soylu"
   ],
   "SourceDatasets": [
     {
