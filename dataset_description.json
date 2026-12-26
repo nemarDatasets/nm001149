@@ -14,10 +14,9 @@
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1016/j.neuropsychologia.2021.108015",
-    "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/DPDVR9"
+    "https://doi.org/10.1016/j.neuropsychologia.2021.108015"
   ],
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The research was approved by the Institutional Review Board of The University of Alabama (IRB # 15-OR-314-R2)."

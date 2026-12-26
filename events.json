@@ -90,7 +90,7 @@
     }
   },
   "value": {
-    "Description": "Sequential integer event ID assigned by MNE during BrainVision export"
+    "Description": "Numeric part of the original S trigger in the marker description. Recording boundaries and equipment comments have no numeric trigger and use n/a."
   },
   "sample": {
     "Description": "Zero-based sample index at 500 Hz"

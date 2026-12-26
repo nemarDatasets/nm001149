@@ -1,15 +1,24 @@
-1.0.5 2026-12-06
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Relabel task-sharedcomponentsinterfere to protocol label task-fractionverification across all 24 subjects, align Authors to Dataverse v1.0 creator ['Brian Rivera'], add SourceDatasets Version '1.0', populate 0.5-70 Hz BrainVision Recorder passband and Cz reference in sidecars/channels.tsv, clarify pybv 'Comment/' event prefix and 25 recruited / 1 excluded participant count in README and sourcedata/README, and refresh NeuralReport QC.
+1.0.6	2026-12-26
+  - Document the Harvard Dataverse source, conversion scope and consent. Add the official CC0-1.0 text and restore the release history.
+  - Replace recording-specific event indices with the original numeric triggers across all recordings. Preserve marker descriptions and timing.
+  - Calculate recording duration from all samples, clarify electrode placement and retain the de-identified BrainVision headers.
+  - Regenerate NeuralReport and store all four report files directly in Git.
 
-1.0.3 2026-12-06
-  - Add verbatim University of Alabama IRB EthicsApprovals (10.1016/j.neuropsychologia.2021.108015), replace per-recording *_events.json with truthful root events.json, enrich actiCHamp hardware sidecars, and generate 4-file derivatives/neuralreport QC summary.
+1.0.5	2026-12-06
+  - Align the task label, creator, source version, acquisition filters and reference with the protocol and record. Refresh NeuralReport.
+  - On 2026-12-25 the NEMAR administrator removed the original source copies. The converted recordings and event tables stayed in place.
 
-1.0.2 2026-12-06
-  - Populate initial per-recording event metadata sidecars (superseded by root events.json in 1.0.3).
+1.0.4	2026-12-06
+  - Add the University of Alabama approval statement, hardware details and a shared event dictionary. Refresh NeuralReport.
 
-1.0.1 2026-12-05
-  - Normalized SourceDatasets DOI and updated initial metadata.
+1.0.3	2026-12-06
+  - Expand the per-recording event dictionaries.
 
-1.0.0 2026-12-05
-  - Initial BIDS conversion of Shared Components Interfere With Fraction Magnitude Verification (DOI 10.7910/DVN/DPDVR9 v1.0) with signal samples preserved unchanged.
+1.0.2	2026-12-05
+  - Clarify float32 conversion precision in the README and add the initial quality report.
+
+1.0.1	2026-12-05
+  - Normalize the source DOI and expand the README.
+
+1.0.0	2026-12-05
+  - Convert Shared Components Interfere With Fraction Magnitude Verification from Harvard Dataverse v1.0 (10.7910/DVN/DPDVR9) to BIDS.
