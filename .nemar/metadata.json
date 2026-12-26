@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "description": "Raw EEG recordings from 24 undergraduate participants performing a fraction magnitude verification task, in which they judged whether a probe fraction and a target fraction had the same numerical value. The recordings were acquired with a 32-channel actiCHamp system at 500 Hz and converted to BrainVision format. The dataset supports study of event-related potentials, such as the N270 and P300, elicited by incongruity in fraction verification.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp system using 32 electrodes in the 10-20 layout, with Cz as the online reference, leaving 31 EEG channels. BrainVision Recorder sampled at 500 Hz with a 0.5-70 Hz acquisition passband. Participants saw a probe fraction followed by a target and pressed a button to indicate a match or mismatch in value. The original EEGLAB files were converted to BrainVision format with float32 samples.",
+  "description": "Raw EEG dataset from 24 undergraduate participants performing a fraction magnitude verification task, in which they judged whether a probe fraction and a target fraction had the same numerical value. Continuous 31-channel recordings were acquired at 500 Hz and total about 16 hours. The data were converted to BrainVision format and support study of ERP effects such as N270 and P300 during fraction verification.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp system using 32 electrodes in the 10-20 layout, with Cz as the online reference (31 EEG channels). BrainVision Recorder sampled at 500 Hz with a 0.5-70 Hz passband. Participants viewed a probe fraction followed by a target and pressed a button to indicate a match or mismatch in value.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,6 +29,9 @@
       "term": "numerical cognition"
     },
     {
+      "term": "mathematical cognition"
+    },
+    {
       "term": "event-related potentials"
     },
     {
@@ -36,16 +39,6 @@
     },
     {
       "term": "P300"
-    },
-    {
-      "term": "Mathematics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008433"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -88,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b6a3f0cf2075c0eea27a571e1b97c98ca7625404a25b661baa8ba4e5c8a5c593"
+  "source_hash": "b2e534766307dd8b21bc4e8bba324c21f0cb558e724b2740260b790e0a31b34b"
 }
