@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "description": "Raw continuous 31-channel scalp EEG recordings from 24 right-handed undergraduate adults performing a fraction magnitude verification task, in which they judged whether a target fraction had the same numerical value as a preceding probe fraction. The data were recorded at The University of Alabama and converted from EEGLAB format to BrainVision format for BIDS. The dataset supports investigation of ERP effects, such as N270 and P300, associated with incongruity in fraction verification.",
-  "methods_description": "EEG was recorded with BrainVision Recorder at 500 Hz using a 32-electrode Brain Products actiCHamp cap referenced online to Cz (31 active channels stored in the raw recordings), with a 0.5-70 Hz acquisition bandpass and electrode impedance below 20 kOhm. Participants judged whether pairs of fractions were numerically equivalent. Recordings were converted from EEGLAB .set/.fdt to BrainVision .vhdr/.vmrk/.eeg using pybv.",
+  "description": "Raw EEG dataset from 24 undergraduate participants performing a fraction magnitude verification task, judging whether a probe fraction and a target fraction had the same numerical value. Each participant has one continuous BrainVision recording with 31 EEG channels sampled at 500 Hz, and the recordings total about 16 hours. The data were converted from the original EEGLAB files released on Harvard Dataverse and accompany a study of incongruity effects in fraction verification.",
+  "methods_description": "Recordings used a Brain Products actiCHamp system with 32 electrodes in the 10-20 layout, Cz as online reference, 500 Hz sampling and a 0.5-70 Hz acquisition passband via BrainVision Recorder. Participants saw a probe fraction followed by a target and pressed a button to indicate a match or mismatch. Original EEGLAB files were converted to BrainVision format with float32 samples.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,7 @@
       "term": "EEG"
     },
     {
-      "term": "fraction verification"
+      "term": "fraction magnitude verification"
     },
     {
       "term": "numerical cognition"
@@ -41,19 +41,7 @@
       "term": "mathematical cognition"
     },
     {
-      "term": "Mathematics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008433"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Evoked Potentials",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+      "term": "incongruity"
     }
   ],
   "related_identifiers": [
@@ -75,7 +63,7 @@
     {
       "identifier": "10.1016/j.neuropsychologia.2021.108015",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -96,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8e746933a69b485b3b3f23ec30e02176b1123298c9ffb6b9960c47fc8e13d619"
+  "source_hash": "3afbcd08b5679516ff740ee0724294a40da96a63e949db37d783b17aaa0e4cc0"
 }
