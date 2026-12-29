@@ -21,5 +21,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The research was approved by the Institutional Review Board of The University of Alabama (IRB # 15-OR-314-R2)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001149"
 }
