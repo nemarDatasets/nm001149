@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001149-blue)](https://doi.org/10.82901/nemar.nm001149)
+
 # Shared Components Interfere With Fraction Magnitude Verification
 
 This raw EEG dataset contains one continuous BrainVision recording for each of 24 participants who judged whether two fractions had the same value. Together the recordings span 15.963828 hours at 500 Hz.
