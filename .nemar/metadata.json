@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "description": "Raw EEG recordings from 24 undergraduate participants performing a fraction magnitude verification task, judging whether two fractions had the same numerical value. The dataset contains continuous BrainVision recordings (31 EEG channels, 500 Hz) totaling about 16 hours, with event markers for stimulus presentation. It supports research on the neural correlates of incongruity in fraction processing.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp system with 32 electrodes in the 10-20 layout, Cz as online reference, at 500 Hz with a 0.5-70 Hz acquisition passband. Participants saw a probe fraction followed by a target and pressed a button to indicate a match or mismatch in value. Original EEGLAB files were converted to BrainVision format with float32 samples.",
+  "description": "Raw EEG recordings from 24 undergraduate participants performing a fraction magnitude verification task, in which they judged whether a probe fraction and a target fraction had the same numerical value. The recordings are continuous BrainVision files sampled at 500 Hz from 31 EEG channels and total about 16 hours. The data were converted from EEGLAB format and accompany a study of incongruity effects (N270 and P300) in fraction verification.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp system using 32 electrodes in the 10-20 layout, with Cz as the online reference. BrainVision Recorder sampled at 500 Hz with a 0.5-70 Hz acquisition passband. Participants saw a probe fraction followed by a target and pressed a button to indicate a match or mismatch in value.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,7 @@
       "term": "fraction magnitude verification"
     },
     {
-      "term": "numerical cognition"
-    },
-    {
       "term": "event-related potentials"
-    },
-    {
-      "term": "mathematics"
     },
     {
       "term": "N270"
@@ -37,10 +31,12 @@
       "term": "P300"
     },
     {
-      "term": "fractions"
+      "term": "numerical cognition"
     },
     {
-      "term": "incongruity"
+      "term": "Mathematics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008433"
     }
   ],
   "related_identifiers": [
@@ -62,7 +58,7 @@
     {
       "identifier": "10.1016/j.neuropsychologia.2021.108015",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,7 +67,7 @@
     "eeg"
   ],
   "sizes": [
-    "3.32 GB (75 files)"
+    "3.32 GB (49 files)"
   ],
   "formats": [
     ".eeg",
