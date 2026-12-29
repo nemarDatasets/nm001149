@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shared Components Interfere With Fraction Magnitude Verification",
-  "description": "Raw EEG recordings from 24 undergraduate participants performing a fraction magnitude verification task, in which they judged whether a probe fraction and a target fraction had the same numerical value. The recordings are continuous BrainVision files sampled at 500 Hz from 31 EEG channels and total about 16 hours. The data were converted from EEGLAB format and accompany a study of incongruity effects (N270 and P300) in fraction verification.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp system using 32 electrodes in the 10-20 layout, with Cz as the online reference. BrainVision Recorder sampled at 500 Hz with a 0.5-70 Hz acquisition passband. Participants saw a probe fraction followed by a target and pressed a button to indicate a match or mismatch in value.",
+  "description": "Raw EEG recordings from 24 undergraduate participants performing a fraction magnitude verification task, in which they judged whether a probe fraction and a target fraction had the same numerical value. The recordings were acquired with a 32-channel actiCHamp system at 500 Hz, total about 16 hours, and are provided in BrainVision format with event markers. The dataset supports study of event-related potentials such as the N270 and P300 related to incongruity in fraction verification.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp system using 32 electrodes in the 10-20 layout, Cz as the online reference (31 EEG channels), sampled at 500 Hz with a 0.5-70 Hz acquisition passband using BrainVision Recorder. Participants viewed a probe fraction followed by a target and pressed a button to indicate a match or mismatch in value. Original EEGLAB files were converted to BrainVision format with float32 samples.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,9 +34,7 @@
       "term": "numerical cognition"
     },
     {
-      "term": "Mathematics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008433"
+      "term": "mathematical cognition"
     }
   ],
   "related_identifiers": [
@@ -79,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "de72c159404334584acf31ac4a5f054b9fbf08f7bf1f718615d9890232a5a9f1"
+  "source_hash": "4f2529018ceb3b5dcd53c446a1fbece282e4dd671e2d666b8c23b37da4f064fa"
 }
